@@ -1,1 +1,1 @@
-Welcome to the Green2 wiki!
+The main point of this wiki is currently just the FAQ.
